@@ -1,0 +1,31 @@
+# 必填: 认证网关基础地址
+EPORTAL_BASE_URL="http://172.16.3.200:801"
+
+# 必填: 校园网账号和密码
+# 如果密码里有 $, ", `, \ 这些字符，需按 Bash 字符串规则转义。
+# 例如 pa$$w"rd 需要写成: "pa\$\$w\"rd"
+# @ 和 _ 不受影响，正常填写就好
+EPORTAL_USER_ACCOUNT="学号/账号"
+EPORTAL_USER_PASSWORD="请替换成你的密码"
+
+# 可选: 指定网卡，不填则自动取默认路由网卡，例如 wlan0 / wlp3s0 / eth0
+EPORTAL_NET_IFACE=""
+
+# 可选: 某些学校要求填写固定参数，可按抓包补全
+EPORTAL_LOGIN_METHOD="1"
+EPORTAL_JS_VERSION="4.1.3"
+EPORTAL_TERMINAL_TYPE="1"
+EPORTAL_LANG="zh-cn"
+
+# 可选: 无线控制器参数，不需要时留空
+EPORTAL_WLAN_USER_IP=""
+EPORTAL_WLAN_USER_IPV6=""
+EPORTAL_WLAN_USER_MAC=""
+EPORTAL_WLAN_AC_IP=""
+EPORTAL_WLAN_AC_NAME=""
+
+# 可选: 自定义 Referer，不填则默认从基础地址推导
+EPORTAL_REFERER=""
+
+# 可选: 如果认证页是 HTTPS 且证书异常，可改为 1 让 curl 使用 --insecure
+EPORTAL_CURL_INSECURE="0"
