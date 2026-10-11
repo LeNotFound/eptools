@@ -1,0 +1,16 @@
+[Unit]
+Description=Campus Network Auth Watchdog
+After=network.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# 可按需修改运行用户与工作目录（如 User=hydro, WorkingDirectory=/home/hydro/eptools）
+User=root
+WorkingDirectory=/opt/eptools
+ExecStart=/bin/bash /opt/eptools/campus_watchdog.sh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

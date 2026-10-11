@@ -1,0 +1,5 @@
+eportal.conf
+watchdog.log
+*.log
+*.bak*
+.DS_Store
